@@ -26,7 +26,7 @@ export default function Hero() {
   </a>
 
   <a
-    href="/Nimisha_George_Resume.pdf"
+    href="/Nimisha George Resume.pdf"
     target="_blank"
     rel="noreferrer"
     className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
@@ -35,7 +35,7 @@ export default function Hero() {
   </a>
 
   <a
-    href="/Nimisha_George_Resume.pdf"
+    href="/Nimisha George Resume.pdf"
     download
     className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
   >

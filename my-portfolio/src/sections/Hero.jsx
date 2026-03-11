@@ -18,20 +18,30 @@ export default function Hero() {
       </p>
 
       <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-        <a
-          href="#projects"
-          className="rounded-full bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:scale-105"
-        >
-          View Projects
-        </a>
+  <a
+    href="#projects"
+    className="rounded-full bg-cyan-400 px-6 py-3 font-semibold text-slate-950 transition hover:scale-105"
+  >
+    View Projects
+  </a>
 
-        <a
-          href="#contact"
-          className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
-        >
-          Contact Me
-        </a>
-      </div>
+  <a
+    href="/Nimisha_George_Resume.pdf"
+    target="_blank"
+    rel="noreferrer"
+    className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
+  >
+    View Resume
+  </a>
+
+  <a
+    href="/Nimisha_George_Resume.pdf"
+    download
+    className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-cyan-400 hover:text-cyan-400"
+  >
+    Download Resume
+  </a>
+</div>
     </section>
   )
 }
